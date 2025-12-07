@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sanatorio SALUS - Frontend</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Sanatorio SALUS</h1>
+<h2>Menú Principal</h2>
+
+<div class="menu">
+    <button onclick="agregarCita()">Agregar Cita</button>
+    <button onclick="verCitasPorDNI()">Ver Citas por DNI</button>
+    <button onclick="listarEspecialistas()">Listar Especialistas</button>
+    <button onclick="buscarEspecialista()">Buscar Especialista</button>
+    <button onclick="editarEspecialista()">Editar Especialista</button>
+    <button onclick="nuevoPaciente()">Nuevo Paciente</button>
+    <button onclick="buscarPaciente()">Buscar Paciente</button>
+    <button onclick="editarPaciente()">Editar Paciente</button>
+    <button onclick="citasPorFecha()">Ver Turnos por Fecha</button>
+</div>
+
+<div id="resultado" class="resultado"></div>
+<!-- MODAL -->
+<div id="modal" onclick="cerrarModal()" style="
+    display:none;
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background:rgba(0,0,0,0.5);
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+">
+    <div id="modal-content" onclick='event.stopPropagation()' style="
+        background:white;
+        padding:20px;
+        min-width:300px;
+        max-width:600px;
+        border-radius:8px;
+        box-shadow:0 0 10px rgba(0,0,0,0.4);
+        cursor:auto;
+    ">
+    </div>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
